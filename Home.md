@@ -57,7 +57,7 @@ Esta es la manera más **rápida y sencilla** de hacer nuestra conexión. Materi
 
 Y esta es la **conexión física**. Se pueden utilizar cables de cualquier color, pero en este conexionado, para mostrarlo con más claridad, he usado diferentes colores. Las líneas **RGB** van los colores que representan: **Rojo**, **verde** y **Azul**. El **amarillo** y el **gris** son para **VS** y **HS**, y el **negro** para **GND**.
 
-https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-04.jpg)
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-04.jpg)
 
 Al ser cables **hembra**, se pueden **enchufar directamente** a los **pines macho** del conector **VGA** del monitor, sin tener que hacer ninguna soldadura. Sólo hay que conectar uno de los pines de masa (**GND**), ya que están conectados internamente. Yo he elegido el **pin** 5 de la VGA
 
