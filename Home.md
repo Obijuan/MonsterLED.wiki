@@ -40,7 +40,7 @@ El **esquema de conexionado** es el siguiente:
 
 ![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion.png)
 
-La conexión entre la VGA y la FPGA la podemos **materializar** de diferentes maneras. Aquí muestro tres formas de hacerlo:
+La **conexión entre la VGA y la FPGA** la podemos **materializar** de diferentes maneras. Aquí muestro tres formas de hacerlo:
 
 * Conexión con cables hembra - hembra
 * Conexión con cables macho - hembra y placa entrenadora
