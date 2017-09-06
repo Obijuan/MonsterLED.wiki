@@ -42,6 +42,7 @@ El **esquema de conexionado** es el siguiente:
 
 ------------
 
+TODO...
 
 ## Credits
 I have based this work on the information available in the [Pong project](http://www.fpga4fun.com/PongGame.html) from **FPGA4fun**
