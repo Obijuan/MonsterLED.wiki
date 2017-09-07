@@ -73,6 +73,40 @@ Y por el otro extremo se conectan a los pines machos del **conector amarillo** d
 
 ### conexión a través de placa de entrenamiento (Breadboard)
 
+Otra forma de conectar la VGA a la FPGA es mediante una **placa de entrenamiento**, donde se colocan las resistencias. Los materiales que se necesitan son:
+
+* 3 resistencias de 270 ohmnios y 1/4W
+* 3 cables hembra-hembra
+* 6 cables macho-hembra
+* 1 placa de entrenamiento
+
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-08.png)
+
+El circuito es igual al anterior, pero ahora se usa la **placa de entrenamiento** para colcar las resistencias. Los cables tres cables hembra-hembra se usan para la conexión de las señales de **GND**, **HS** y **VS**. Los cables macho - hembra se corresponden con las señales **R**, **G** y **B**, y van desde el conector VGA hasta la placa de entrenamiento (macho).  Se conectan con la resistencia, y por el otro extremo sale otro cable macho-hembra hacia el conector amarillo de la Icezum Alhambra.
+
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-09.jpg)
+
+
+### Conexión con PCB propio
+
+Las dos opciones anteriores son muy sencillas y están bien para hacer pruebas rápidas, sin embargo, para poder probar diferentes monitores, o para hacer demos en las charlas/talleres es más práctico **soldar una placa propia**
+
+Los **componentes necesarios** son:
+
+* Conector hembra de VGA para circuito impreso
+* 3 resistencias de 270 ohmios y 1/4W
+* Un cable hembra-hembra (para la conexión de GND)
+* Un cable de bus
+* Una placa para soldadura de prototipos
+
+Cada uno se puede hacer la placa a su manera. El **prototipo** que yo he creado es este
+
+https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-10.png)
+
+Y esta es la **conexión a la FPGA**. Se utiliza un **cable de bus** que se pincha en los conectores macho de la placa por un lado, y en el conector amarillo de la Izum Alhambra. Hay que colocar un **cable hembra-hembra** adicional para la conexión de GND
+
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-11.jpg)
+
 
 ------------
 
