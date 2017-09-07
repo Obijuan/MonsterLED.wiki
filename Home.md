@@ -101,7 +101,7 @@ Los **componentes necesarios** son:
 
 Cada uno se puede hacer la placa a su manera. El **prototipo** que yo he creado es este
 
-https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-10.png)
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-10.png)
 
 Y esta es la **conexión a la FPGA**. Se utiliza un **cable de bus** que se pincha en los conectores macho de la placa por un lado, y en el conector amarillo de la Izum Alhambra. Hay que colocar un **cable hembra-hembra** adicional para la conexión de GND
 
