@@ -107,11 +107,35 @@ Y esta es la **conexión a la FPGA**. Se utiliza un **cable de bus** que se pinc
 
 ![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-FPGA-conexion-11.jpg)
 
+## Probando el MonsterLED
 
-------------
+Para probar el monsterLED sigue los **siguientes pasos**:
 
-TODO...
+1. **Conecta la Icezum Alhambra** a la pantalla VGA, como se ha indicado en el apartado anterior
 
-## Credits
-I have based this work on the information available in the [Pong project](http://www.fpga4fun.com/PongGame.html) from **FPGA4fun**
+2. **Baja este circuito de ejemplo**: [03-VGALED-red-Parpadeo.ice](https://github.com/Obijuan/MonsterLED/raw/master/vga_collection/examples/01-VGA-LED-Tests/03-VGALED-red-Parpadeo.ice)
+
+3. **Ábrelo en Icestudio**
+
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-LED-01.png)
+
+4. **Cárgalo** en la Icezum Alhambra
+
+5. **La pantalla empezará a parpadear** (rojo-negro) a una velocidad de 1 vez por segundo
+
+![](https://github.com/Obijuan/MonsterLED/raw/master/wiki/vga-LED-02.gif)
+
+
+## Creditos
+
+* He basado este trabajo en la información disponible en este enlace [Pong project](http://www.fpga4fun.com/PongGame.html) de **FPGA4fun**. ¡Muchas gracias!
+
+## Autor
+
+* [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/Obijuan/myslides/raw/master/wiki/attribution-share-alike-creative-commons-license.png)  
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
